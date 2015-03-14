@@ -1,5 +1,7 @@
 Connecting the nav6 IMU to the cRio processor on a FIRST FRC robot is a very simple process and can be accomplished in just a few minutes.
 
+![](https://nav6.googlecode.com/svn/trunk/images/FRCMounting.png)
+
 The following are needed to accomplish this integration:
 
 nav6 IMU Circuit Board
